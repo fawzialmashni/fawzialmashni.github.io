@@ -42,7 +42,10 @@
     return `<li><a href="#${c.id}" data-cat="${c.id}">${esc(c.name)}<span>${c.count || `${n} ${n === 1 ? 'film' : 'films'}`}</span></a></li>`;
   }).join('');
 
-  $('clientList').innerHTML = CLIENTS.map(([n, id]) => `<li>${id ? `<button type="button" data-open="${id}" aria-label="${esc(n)}, watch a film">${esc(n)}</button>` : esc(n)}</li>`).join('');
+  $('clientList').innerHTML = CLIENTS.map(c => {
+    const logo = `<img src="${c.logo}" alt="${esc(c.name)}" style="width:${c.size}%">`;
+    return `<li>${c.film ? `<button type="button" data-open="${c.film}" aria-label="${esc(c.name)}, watch a film">${logo}<span>Watch film</span></button>` : logo}</li>`;
+  }).join('');
 
   const SCENES = [
     ['Sunrise from a high point in town', 'A single static frame, the whole town below the first light', 'Extreme wide', 'Static', 'High, from a high point', 'Sunrise, golden light'],

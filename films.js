@@ -91,12 +91,34 @@ const FILMS = [
 ];
 
 const CLIENTS = [
-  ['Arab Islamic Bank', 'aib-dream'], ['Birzeit University'], ['UNDP'], ['Palestinian Federation of Industries', 'pfi-dream'],
-  ['HONOR'], ['In’ash Al-Usra Association'], ['Jaffa Surgical Specialized Hospital'], ['Hand Made Palestine', 'glass'],
-  ['Atelier Faros'], ['Al-Murshid', 'murshid'], ['Thawq Sweets'], ['Al Mashreq Insurance'], ['Basma Maqdisiya'], ['King Clean'],
-  ['VR Zone'], ['Dalia Association'], ['Invictus', 'invictus-study'], ['Blessed Land Honey'], ['World of Wraps'], ['B1 Burgers'],
-  ['Brikn'], ['Beyond Pink'], ['Naseej Jerusalem Auction'], ['Abu Sameer'], ['Pal MedService'], ['Espresso Shot'],
-  ['Frezyderm'], ['Global Shapers Community Ramallah']
+  { name: 'Arab Islamic Bank', logo: 'logos/aib.png', size: 56, film: 'aib-dream' },
+  { name: 'Birzeit University', logo: 'logos/birzeit.png', size: 81, film: '' },
+  { name: 'UNDP', logo: 'logos/undp.png', size: 30, film: '' },
+  { name: 'Palestinian Federation of Industries', logo: 'logos/pfi.png', size: 83, film: 'pfi-dream' },
+  { name: 'HONOR', logo: 'logos/honor.png', size: 83, film: '' },
+  { name: 'In’ash Al-Usra Association', logo: 'logos/inash.png', size: 53, film: '' },
+  { name: 'Jaffa Surgical Specialized Hospital', logo: 'logos/jssh.png', size: 83, film: '' },
+  { name: 'Hand Made Palestine', logo: 'logos/handmade.png', size: 45, film: 'glass' },
+  { name: 'Atelier Faros', logo: 'logos/faros.png', size: 52, film: '' },
+  { name: 'Al-Murshid', logo: 'logos/murshid.png', size: 49, film: 'murshid' },
+  { name: 'Thawq Sweets', logo: 'logos/thawq.png', size: 54, film: '' },
+  { name: 'Al Mashreq Insurance', logo: 'logos/mashreq.png', size: 61, film: '' },
+  { name: 'Basma Maqdisiya', logo: 'logos/basma.png', size: 61, film: '' },
+  { name: 'King Clean', logo: 'logos/kingclean.png', size: 42, film: '' },
+  { name: 'VR Zone', logo: 'logos/vrzone.png', size: 52, film: '' },
+  { name: 'Dalia Association', logo: 'logos/dalia.png', size: 29, film: '' },
+  { name: 'Invictus', logo: 'logos/invictus.png', size: 41, film: 'invictus-study' },
+  { name: 'Blessed Land Honey', logo: 'logos/honey.png', size: 83, film: '' },
+  { name: 'World of Wraps', logo: 'logos/wraps.png', size: 69, film: '' },
+  { name: 'B1 Burgers', logo: 'logos/b1.png', size: 83, film: '' },
+  { name: 'Brikn', logo: 'logos/brikn.png', size: 78, film: '' },
+  { name: 'Beyond Pink', logo: 'logos/beyondpink.png', size: 69, film: '' },
+  { name: 'Naseej Jerusalem Auction', logo: 'logos/naseej.png', size: 50, film: '' },
+  { name: 'Abu Sameer', logo: 'logos/abusameer.png', size: 43, film: '' },
+  { name: 'Pal MedService', logo: 'logos/palmed.png', size: 63, film: '' },
+  { name: 'Espresso Shot', logo: 'logos/espresso.png', size: 69, film: '' },
+  { name: 'Frezyderm', logo: 'logos/frezyderm.png', size: 83, film: '' },
+  { name: 'Global Shapers Community Ramallah', logo: 'logos/shapers.png', size: 56, film: '' }
 ];
 
 const REEL = {
