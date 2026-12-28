@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fawzi Al-Mashni, Film Director</title>
+<meta name="description" content="Film director and creative storyteller in Ramallah, Palestine. Documentaries, commercials, social films and brand films.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fawzi Al-Mashni, Film Director">
+<meta property="og:description" content="Documentaries, commercials, social films and brand films. Watch the work.">
+<meta property="og:url" content="https://bakr0010.github.io/fawzi-al-mashni/">
+<meta property="og:image" content="https://bakr0010.github.io/fawzi-al-mashni/i/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@500;600&family=Inter+Tight:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="mark" href="#top">Fawzi Al-Mashni</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a class="wide" href="#behind">Behind the scenes</a>
+    <a class="wide" href="#approach">Approach</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="top">
+  <video id="heroVideo" muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <div class="heroTop">
+    <div class="who">
+      <p class="name">Fawzi Al-Mashni</p>
+      <p class="label">Film Director · Creative Storyteller</p>
+    </div>
+    <div class="intro">
+      <p>I create stories, shape emotions, and bring ideas to life through the language of film.</p>
+      <div class="acts">
+        <button class="solid" type="button" data-open="reel">Watch showreel</button>
+        <a class="line" href="#work">Explore my work</a>
+      </div>
+    </div>
+  </div>
+  <h1>Stories in motion.</h1>
+  <div class="heroFoot">
+    <button id="now" type="button"><span class="dim">On screen</span> <span id="nowTitle"></span></button>
+    <button id="heroToggle" type="button">Pause</button>
+  </div>
+</section>
+
+<section class="purpose">
+  <h2>Frames with purpose.</h2>
+  <p class="lede">Every frame has a reason. Every story deserves a vision. I approach filmmaking through creative direction, visual storytelling, and the details that bring a scene to life.</p>
+  <div class="pair">
+    <figure>
+      <video data-loop="c/van.mp4" poster="i/van.jpg" muted loop playsinline preload="none" aria-label="A driver in a dark van looks out of the window"></video>
+      <figcaption>His real life. Dark, close, sitting still.</figcaption>
+    </figure>
+    <figure>
+      <video data-loop="c/dream.mp4" poster="i/dream.jpg" muted loop playsinline preload="none" aria-label="The same man in a suit walks through a bright office"></video>
+      <figcaption>His daydream. Bright, wide, always walking.</figcaption>
+    </figure>
+  </div>
+  <p class="from">Both from <button type="button" data-open="pfi-dream">I Dreamed of My Own Company</button></p>
+</section>
+
+<section class="index" id="work">
+  <h2>The work.</h2>
+  <div class="indexGrid">
+    <ul id="cats"></ul>
+    <div class="peek" aria-hidden="true"><img id="peekImg" alt=""><video id="peekVideo" muted loop playsinline preload="none"></video></div>
+  </div>
+</section>
+
+<section class="docs" id="documentary">
+  <div class="head">
+    <h2>People first.</h2>
+    <p>Behind every story, there are people. Their voices, emotions, and experiences are what make a film worth watching.</p>
+  </div>
+  <div data-film="glass" class="full"></div>
+  <div class="docsPair">
+    <div data-film="wood"></div>
+    <div data-film="tatreez"></div>
+  </div>
+</section>
+
+<section class="ads" id="commercials">
+  <div class="head">
+    <h2>Beyond the frame.</h2>
+    <p>Direction goes beyond the camera. It’s about shaping performances, building moments, and translating ideas into visual experiences.</p>
+  </div>
+  <div data-film="aib-dream" class="adA"></div>
+  <div data-film="murshid" class="adB"></div>
+  <div data-film="aib-good" class="adC"></div>
+</section>
+
+<section class="social" id="social">
+  <div class="head">
+    <h2>Stories that connect.</h2>
+    <p>Creative ideas deserve more than attention. They deserve to connect with people.</p>
+  </div>
+  <div class="tallGrid">
+    <div data-film="invictus-study"></div>
+    <div data-film="invictus-place"></div>
+    <div data-film="shawarma"></div>
+    <div data-film="pizza"></div>
+  </div>
+  <div data-film="flistia" class="agency"></div>
+</section>
+
+<section class="corp" id="corporate">
+  <div class="head">
+    <h2>Built around brands.</h2>
+    <p>Every brand has a story. The challenge is finding the right way to tell it.</p>
+  </div>
+  <p class="brief">One loan programme for small businesses, told twice: a daydream for the wide screen, and an argument across a desk for the phone.</p>
+  <div class="duo">
+    <div data-film="pfi-dream"></div>
+    <div data-film="pfi-boss"></div>
+  </div>
+</section>
+
+<section class="board" id="narrative">
+  <div class="head">
+    <h2>My hometown.</h2>
+    <p>Before there is a film, there is a shot list. This is Fawzi’s storyboard for a film about the town he comes from, in five scenes.</p>
+  </div>
+  <ol id="scenes"></ol>
+</section>
+
+<section class="bts" id="behind">
+  <div class="head">
+    <h2>Making the frame.</h2>
+    <p>Most of directing happens beside the camera: talking to people, placing the light, deciding what stays out of the shot.</p>
+  </div>
+  <div class="btsGrid">
+    <figure class="b1">
+      <img src="i/bts-glass.jpg" width="1200" height="1600" loading="lazy" alt="A crew films an older craftsman seated under a softbox in a dark workshop, with blue glassware on the shelves behind him">
+      <figcaption>The interview for the Hebron glass film. One softbox on the craftsman, a small lamp by his glassware, and the rest of the workshop left dark.</figcaption>
+    </figure>
+    <figure class="b2">
+      <img src="i/bts-tatreez.jpg" width="1600" height="900" loading="lazy" alt="A camera and monitor frame a woman being interviewed while other women sit around the living room">
+      <figcaption>The tatreez interviews. The frame holds one woman, and the others stay in the room.</figcaption>
+    </figure>
+    <div class="slate b3" data-empty><strong>On set with Fawzi</strong><span>Behind-the-scenes compilation to be added</span></div>
+  </div>
+</section>
+
+<section class="approach" id="approach">
+  <h2>More than what the camera sees.</h2>
+  <div class="apGrid">
+    <img src="i/fawzi.jpg" width="900" height="900" loading="lazy" alt="Portrait of Fawzi Al-Mashni in a navy suit in front of a stone building">
+    <div>
+      <div class="lede">
+        <p>From developing the initial concept to shaping performances and visual compositions, my approach to directing is built around understanding the story first.</p>
+        <p>I believe every production has its own language, and every frame should serve a purpose.</p>
+      </div>
+      <ul class="areas">
+        <li>Creative direction</li>
+        <li>Visual storytelling</li>
+        <li>Script development</li>
+        <li>Actor & performance direction</li>
+        <li>Scene composition</li>
+        <li>Shot planning</li>
+        <li>Creative concept development</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="together">
+  <div class="head">
+    <h2>Built together.</h2>
+    <p>The brands and organizations behind the films on this page.</p>
+  </div>
+  <ul>
+    <li><b>Arab Islamic Bank (AIB)</b><span>Client, 90 Thousand Dreams</span></li>
+    <li><b>Palestinian Federation of Industries</b><span>Client, two campaign films</span></li>
+    <li><b>Al Murshid</b><span>Client, The Guide</span></li>
+    <li><b>Invictus Café</b><span>Client, two social films</span></li>
+    <li><b>Flistia</b><span>Agency, Young Minds, Bold Ideas</span></li>
+  </ul>
+</section>
+
+<section class="last">
+  <video data-loop="c/end.mp4" poster="i/end.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+  <h2>A film for every story.</h2>
+  <p>From documentaries to commercials, I explore different formats with one purpose: telling stories that connect.</p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Let’s create something.</h2>
+  <p class="lede">Have a story worth telling? Let’s bring it to life.</p>
+  <dl>
+    <div><dt>Email</dt><dd><a href="mailto:fmashni19@gmail.com">fmashni19@gmail.com</a><button type="button" data-copy="fmashni19@gmail.com">Copy</button></dd></div>
+    <div><dt>WhatsApp</dt><dd><a href="https://wa.me/970592716218" target="_blank" rel="noopener">+970 59 271 6218</a><button type="button" data-copy="+970592716218">Copy</button></dd></div>
+    <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/fawzi_mashni19/" target="_blank" rel="noopener">@fawzi_mashni19</a></dd></div>
+    <div><dt>Based in</dt><dd>Ramallah, Palestine</dd></div>
+    <div><dt>Speaks</dt><dd>Arabic, Portuguese, English, Spanish</dd></div>
+  </dl>
+</section>
+
+</main>
+
+<footer><span>Fawzi Al-Mashni</span><a href="#top">Back to top</a></footer>
+
+<dialog id="player" aria-labelledby="pTitle">
+  <div class="stage">
+    <video id="pVideo" playsinline preload="metadata"></video>
+    <button id="pClose" type="button">Close</button>
+    <div class="bar">
+      <button id="pPlay" type="button">Play</button>
+      <input id="pSeek" type="range" min="0" max="1000" value="0" aria-label="Position in film">
+      <span id="pTime">0:00 / 0:00</span>
+      <button id="pMute" type="button">Mute</button>
+      <button id="pFull" type="button">Full screen</button>
+    </div>
+  </div>
+  <div class="info">
+    <div><p id="pAr" lang="ar" dir="rtl"></p><h3 id="pTitle"></h3></div>
+    <p id="pDesc"></p>
+    <dl id="pMeta"></dl>
+    <div class="step"><button id="pPrev" type="button">Previous film</button><button id="pNext" type="button">Next film</button></div>
+  </div>
+</dialog>
+
+<script src="films.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
