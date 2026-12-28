@@ -111,9 +111,6 @@ figcaption{margin-top:12px;color:var(--grey);max-width:34em}
 .tallGrid>:nth-child(4){margin-top:16vw}
 .tallGrid .t{font-size:clamp(20px,1.7vw,28px)}
 .social .frame.slate{background:#343434}
-.agency{margin-top:clamp(56px,7vw,120px);display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gap);align-items:end}
-.agency .frame{grid-column:1/9}
-.agency .cap{grid-column:9/13;padding:0}
 
 .brief{font-size:clamp(20px,2.1vw,32px);line-height:1.28;letter-spacing:-.015em;max-width:27em;margin:0 0 clamp(32px,4vw,64px)}
 .duo{display:grid;grid-template-columns:1.7778fr .5625fr;gap:var(--gap)}
@@ -243,9 +240,9 @@ h1{font-size:19.5vw;white-space:normal;max-width:5em}
 .full .cap{display:block}
 .docsPair{grid-template-columns:1fr;gap:56px}
 .docsPair>:last-child{margin:0 0 0 14%}
-.ads,.adA,.adB,.agency{display:block}
+.ads,.adA,.adB{display:block}
 .ads>*+*{margin-top:56px}
-.ads .cap,.agency .cap{padding-top:16px}
+.ads .cap{padding-top:16px}
 .adA .frame{width:calc(100% + var(--pad)*2);margin-inline:calc(var(--pad)*-1)}
 .adC{margin-inline-start:20%}
 .tallGrid{grid-template-columns:1fr 1fr;row-gap:40px}

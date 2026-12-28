@@ -105,7 +105,7 @@
     const tall = portrait.matches;
     marks = tall ? ON_SCREEN.tall : ON_SCREEN.wide;
     hero.poster = tall ? 'i/hero-tall.jpg' : 'i/hero.jpg';
-    hero.src = tall ? 'c/hero-tall.mp4' : 'c/hero.mp4';
+    hero.src = tall ? 'c/hero-tall.mp4' : 'c/hero.mp4?v=2';
     mark();
     if (!still) hero.play().catch(() => {});
   };
