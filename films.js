@@ -11,84 +11,96 @@ const CATEGORIES = [
 const FILMS = [
   {
     id: 'glass', cat: 'documentary', kind: 'Documentary film',
-    title: 'The Art of Glass', client: '', year: '2026', role: 'Director',
+    title: 'The Art of Glass', client: 'Hand Made Palestine', year: '2026', role: 'Director, screenwriter and scriptwriter',
     desc: 'Thirty-five years at the furnace. A Hebron glassblower on the craft he learned from his father, makes from discarded bottles, and still dreams about at night.',
+    result: 'Now playing for customers abroad, including at the Atelier Faros store in Porto.',
     ratio: '16:9', length: '4:39', still: 'i/glass.jpg', clip: 'c/glass.mp4', src: 'v/glass.mp4'
   },
   {
     id: 'wood', cat: 'documentary', kind: 'Documentary film',
-    title: 'Bethlehem Wood', client: '', year: '2026', role: 'Director',
+    title: 'Bethlehem Wood', client: 'Hand Made Palestine', year: '2026', role: 'Director, screenwriter and scriptwriter',
     desc: 'Olive wood, one family, two generations. A father and son keep their workshop going while war cuts off the wood, and the visitors who buy it.',
+    result: 'Now playing for customers abroad, including at the Atelier Faros store in Porto.',
     ratio: '16:9', length: '5:14', still: 'i/wood.jpg', clip: 'c/wood.mp4', src: 'v/wood.mp4'
   },
   {
     id: 'tatreez', cat: 'documentary', kind: 'Documentary film',
-    title: 'Palestinian Women & Tatreez', client: '', year: '', role: 'Director',
+    title: 'Palestinian Women & Tatreez', client: 'Hand Made Palestine', year: '', role: 'Director, screenwriter and scriptwriter',
     desc: 'Palestinian women and the embroidery they keep alive.',
     ratio: '16:9', length: '', still: 'i/bts-tatreez.jpg', clip: '', src: ''
   },
   {
     id: 'aib-dream', cat: 'commercials', kind: 'TV commercial',
-    title: '90 Thousand Dreams', ar: '90 ألف حلم', client: 'Arab Islamic Bank (AIB)', year: '2026', role: 'Director',
+    title: '90 Thousand Dreams', ar: '90 ألف حلم', client: 'Arab Islamic Bank (AIB)', year: '2026', role: 'Director, screenwriter and scriptwriter',
     desc: 'One exam, one message, one family holding its breath. Ninety thousand is only a number until you follow a single student through it.',
     ratio: '16:9', length: '1:06', still: 'i/aib-dream.jpg', clip: 'c/aib-dream.mp4', src: 'v/aib-dream.mp4'
   },
   {
     id: 'murshid', cat: 'commercials', kind: 'Commercial',
-    title: 'The Guide', ar: 'المرشد', client: 'Al Murshid', year: '2026', role: 'Director',
+    title: 'The Guide', ar: 'المرشد', client: 'Al-Murshid', year: '2026', role: 'Director, screenwriter and scriptwriter',
     desc: 'An app, cast as a person. Lost, stuck with a broken phone or a flat tyre, people in the street meet a man in black who always knows the way.',
+    result: 'The launch videos reached 383K people with the first and 132K+ with the second.',
     ratio: '16:9', length: '0:43', still: 'i/murshid.jpg', clip: 'c/murshid.mp4', src: 'v/murshid.mp4'
   },
   {
     id: 'aib-good', cat: 'commercials', kind: 'TV commercial',
-    title: 'Good Starts with You', ar: 'الخير يبدأ منك', client: 'Arab Islamic Bank (AIB)', year: '', role: 'Director',
+    title: 'Good Starts with You', ar: 'الخير يبدأ منك', client: 'Arab Islamic Bank (AIB)', year: '', role: 'Director, screenwriter and scriptwriter',
     desc: '',
     ratio: '16:9', length: '', still: '', clip: '', src: ''
   },
   {
     id: 'invictus-study', cat: 'social', kind: 'Social film',
-    title: 'A Study Day in Invictus', client: 'Invictus Café', year: '2025', role: 'Director',
+    title: 'A Study Day in Invictus', client: 'Invictus Café', year: '2025', role: 'Director, screenwriter and scriptwriter',
     desc: 'One student, one table, one long drink. A working day told through hands, keys and ice.',
     ratio: '9:16', length: '0:29', still: 'i/invictus-study.jpg', clip: 'c/invictus-study.mp4', src: 'v/invictus-study.mp4'
   },
   {
     id: 'invictus-place', cat: 'social', kind: 'Social film',
-    title: 'We Are Invictus', client: 'Invictus Café', year: '2025', role: 'Director',
+    title: 'We Are Invictus', client: 'Invictus Café', year: '2025', role: 'Director, screenwriter and scriptwriter',
     desc: 'The café after dark, introduced as a group of friends.',
     ratio: '9:16', length: '0:25', still: 'i/invictus-place.jpg', clip: 'c/invictus-place.mp4', src: 'v/invictus-place.mp4'
   },
   {
     id: 'shawarma', cat: 'social', kind: 'Social film',
-    title: 'Shawarma Abu Adam', client: 'Shawarma Abu Adam', year: '', role: 'Director', desc: '',
+    title: 'Shawarma Abu Adam', client: 'Shawarma Abu Adam', year: '', role: 'Director, screenwriter and scriptwriter', desc: '',
     ratio: '9:16', length: '', still: '', clip: '', src: ''
   },
   {
     id: 'pizza', cat: 'social', kind: 'Social film',
-    title: 'Pizza Venice / World of Wraps', client: 'Pizza Venice / World of Wraps', year: '', role: 'Director', desc: '',
+    title: 'Pizza Venice / World of Wraps', client: 'Pizza Venice / World of Wraps', year: '', role: 'Director, screenwriter and scriptwriter', desc: '',
     ratio: '9:16', length: '', still: '', clip: '', src: ''
   },
   {
     id: 'flistia', cat: 'social', kind: 'Agency film',
-    title: 'Young Minds, Bold Ideas', client: 'Flistia', year: '2026', role: 'Director',
+    title: 'Young Minds, Bold Ideas', client: 'Flistia', year: '2026', role: 'Director, screenwriter and scriptwriter',
     desc: 'A client phones the agency with the usual questions. The answer is always “of course”. The cutaways tell the rest.',
     ratio: '16:9', length: '0:41', still: 'i/flistia.jpg', clip: 'c/flistia.mp4', src: 'v/flistia.mp4'
   },
   {
     id: 'pfi-dream', cat: 'corporate', kind: 'Campaign film',
-    title: 'I Dreamed of My Own Company', ar: 'كان حلمي يكون عندي شركتي', client: 'Palestinian Federation of Industries', year: '2026', role: 'Director',
+    title: 'I Dreamed of My Own Company', ar: 'كان حلمي يكون عندي شركتي', client: 'Palestinian Federation of Industries', year: '2026', role: 'Director, screenwriter and scriptwriter',
     desc: 'A van driver pictures the company he wants to run. Then the ride ends, and so does the daydream: how do you pay for it?',
     ratio: '16:9', length: '0:45', still: 'i/pfi-dream.jpg', clip: 'c/pfi-dream.mp4', src: 'v/pfi-dream.mp4'
   },
   {
     id: 'pfi-boss', cat: 'corporate', kind: 'Campaign film',
-    title: 'The Worried Boss', ar: 'معلم، مالك مهموم؟', client: 'Palestinian Federation of Industries', year: '2026', role: 'Director',
-    desc: 'New machines, more staff, more room. Everything the boss wants, argued across one desk.',
+    title: 'Malik, the Worried Owner', ar: 'معلم مالك مهموم', client: 'Palestinian Federation of Industries', year: '2026', role: 'Director, screenwriter and scriptwriter',
+    desc: 'New machines, more staff, more room. Everything Malik wants, argued across one desk.',
     ratio: '9:16', length: '0:51', still: 'i/pfi-boss.jpg', clip: 'c/pfi-boss.mp4', src: 'v/pfi-boss.mp4'
   }
 ];
 
+const CLIENTS = [
+  ['Arab Islamic Bank', 'aib-dream'], ['Birzeit University'], ['UNDP'], ['Palestinian Federation of Industries', 'pfi-dream'],
+  ['HONOR'], ['In’ash Al-Usra Association'], ['Jaffa Surgical Specialized Hospital'], ['Hand Made Palestine', 'glass'],
+  ['Atelier Faros'], ['Al-Murshid', 'murshid'], ['Thawq Sweets'], ['Al Mashreq Insurance'], ['Basma Maqdisiya'], ['King Clean'],
+  ['VR Zone'], ['Dalia Association'], ['Invictus', 'invictus-study'], ['Blessed Land Honey'], ['World of Wraps'], ['B1 Burgers'],
+  ['Brikn'], ['Beyond Pink'], ['Naseej Jerusalem Auction'], ['Abu Sameer'], ['Pal MedService'], ['Espresso Shot'],
+  ['Frezyderm'], ['Global Shapers Community Ramallah']
+];
+
 const REEL = {
-  id: 'reel', kind: 'Showreel', title: 'Showreel', client: '', year: '2026', role: 'Director',
+  id: 'reel', kind: 'Showreel', title: 'Showreel', client: '', year: '2026', role: 'Director, screenwriter and scriptwriter',
   desc: 'Moments from the films on this page. Silent.', ratio: '2.39:1', length: '0:33',
   still: 'i/hero.jpg', src: 'v/reel.mp4'
 };

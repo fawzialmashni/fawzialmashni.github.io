@@ -20,8 +20,9 @@
         : `<div class="frame slate"><strong${f.ar ? ' lang="ar" dir="rtl"' : ''}>${esc(f.ar || f.title)}</strong><span>Film to be added</span></div>`;
     return `${frame}<div class="cap">
       ${!f.src && !f.still && !f.ar ? '' : `<h3 class="t">${f.ar && f.src ? `<span class="ar" lang="ar" dir="rtl">${esc(f.ar)}</span>` : ''}${esc(f.title)}</h3>`}
-      <p class="m">${esc(meta)}<br>${esc(f.role)}: Fawzi Al-Mashni</p>
-      ${f.desc ? `<p class="d">${esc(f.desc)}</p>` : ''}</div>`;
+      <p class="m">${esc(meta)}<br>${esc(f.role)}: <span class="nw">Fawzi Al-Mashni</span></p>
+      ${f.desc ? `<p class="d">${esc(f.desc)}</p>` : ''}
+      ${f.result ? `<p class="d res">${esc(f.result)}</p>` : ''}</div>`;
   };
 
   const visible = f => SHOW_EMPTY_SLOTS || f.src;
@@ -40,6 +41,8 @@
     const n = FILMS.filter(f => f.cat === c.id && visible(f)).length;
     return `<li><a href="#${c.id}" data-cat="${c.id}">${esc(c.name)}<span>${c.count || `${n} ${n === 1 ? 'film' : 'films'}`}</span></a></li>`;
   }).join('');
+
+  $('clientList').innerHTML = CLIENTS.map(([n, id]) => `<li>${id ? `<button type="button" data-open="${id}" aria-label="${esc(n)}, watch a film">${esc(n)}</button>` : esc(n)}</li>`).join('');
 
   const SCENES = [
     ['Sunrise from a high point in town', 'A single static frame, the whole town below the first light', 'Extreme wide', 'Static', 'High, from a high point', 'Sunrise, golden light'],
@@ -139,7 +142,7 @@
     $('pTitle').textContent = f.title;
     $('pAr').textContent = f.ar || '';
     $('pDesc').textContent = f.desc;
-    $('pMeta').innerHTML = [['Type', f.kind], ['Client', f.client], ['Year', f.year], ['Role', f.role], ['Format', f.ratio]]
+    $('pMeta').innerHTML = [['Type', f.kind], ['Client', f.client], ['Year', f.year], ['Role', f.role], ['Format', f.ratio], ['Result', f.result]]
       .filter(r => r[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
     $('pMute').hidden = f.id === 'reel';
     $('pSeek').value = 0;
